@@ -1,0 +1,31 @@
+#root {
+  margin: 0 auto;
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.App {
+  display: flex;
+  height: 100vh;
+
+  width: 100%;
+  align-items: center;
+  justify-content: center;
+}
+.CardsContainer {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  gap: 30px;
+}
+
+.item {
+  width: 100%;
+  display: flex;
+  font-size: 20px;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+}

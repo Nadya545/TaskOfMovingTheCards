@@ -92,15 +92,15 @@ function App() {
   };
 
   const handleMove = (index) => {
-    if (index === targetCardIndex) {
-      const newCards = getMoveForId(selectedIds, targetCardIndex, cards);
-      setCards(newCards);
-    }
+    const newCards = getMoveForId(selectedIds, index, cards);
+    setCards(newCards);
+    setSelectedIds([]);
   };
 
   return (
     <div className="App">
       <CardsContainer
+        handleMove={handleMove}
         setSelectedIds={setSelectedIds}
         selectedIds={selectedIds}
         cards={cards}
